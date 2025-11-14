@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js , html , css</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="bloc">
+        <p id="title">Le pire site de l'histoire</p>        
+        <button onclick="changerTexte()">Changer le texte</button>
+        <button id="boutonImg">Changer l'image</button>
+        <button id="toggleImage()">faire disparaitre la photo</button>
+        <img id="imageTitle" alt="dracaufeu.webp" alt="Image">
+        <p>blabla</p>
+        <button id="changerCouleur">Activer le mode sombre</button>
+    </div>
+    <div class="tabs">
+      <button class="tab" data-target="t1">dracaufeu</button>
+      <button class="tab" data-target="t2">tortank</button>
+      <button class="tab" data-target="t3">florizarre</button>
+    </div>
+
+    <div id="t1" class="content">un dragon de feu qui crache des flammes</div>
+    <div id="t2" class="content" >une tortue a canon qui tire de l'eau</div>
+    <div id="t3" class="content" >une créature bizarre a quatre pattes qui a un arbre sur son dos.</div>
+
+    <script src="main.js"></script>
+</body>
+</html>

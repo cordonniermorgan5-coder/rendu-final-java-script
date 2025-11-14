@@ -1,0 +1,198 @@
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header img {
+    width: 100px;
+}
+
+section.top-page {
+    background: url('../images/wallpapper.webp');
+    background-size: cover;
+    height: 100vh;
+}
+
+/* page d'acceuil */
+/* slogan + bouton */
+.landing-page {
+    text-align: center;
+    position: relative;
+    height: 100vh; /* Prendre toute la hauteur de la fenêtre */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.big-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 20px 0;
+    color: white;
+}
+
+/* Bouton scroll */
+.scroll-down {   
+    display: inline-block; 
+    font-size: 18px;
+    font-weight: bold;
+    color: #007BFF;
+    text-decoration: none;
+    padding: 10px;
+    border: 2px solid #007BFF;
+    border-radius: 5px;
+    top: 50%;
+}
+
+.scroll-down:hover {
+    background-color: #007BFF;
+    color: #fff;
+}
+
+/* barre de navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+}
+
+
+/* section services  */
+
+.services {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Pour chaque item de service */
+.service-item {
+    text-align: center;
+    max-width: 200px;
+}
+
+.service-icon {
+    width: 50px; 
+    height: 50px;
+    object-fit: contain; /* Garde les proportions de l'image */
+    margin-bottom: 10px;
+}
+
+.service-details {
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0;
+}
+
+.delivery-icon {
+    display: block;
+    margin-top: 10px;
+}
+
+
+meillleurs ventes
+
+.section-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+
+.items {
+    padding: 40px 20px;
+    /* background-color: #f9f9f9; */
+    text-align: center;
+}
+
+.bests-figurines {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px; 
+} 
+
+
+.fig-box{
+    min-width: 350px;
+    height: 500px;
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.fig-box:hover {
+    transform: scale(1.1);
+}
+
+.figurine1{
+    background-image: url(../images/nos_meilleures_ventes/carapuce.webp);
+}
+
+.figurine2{
+    background-image: url(../images/nos_meilleures_ventes/pikachu.webp);
+}
+
+.figurine3{
+    background-image: url(../images/nos_meilleures_ventes/dracaufeu.webp);
+}
+
+.figurine4{
+    background-image:url(../images/nos_meilleures_ventes/lucario.jpg) ;
+}
+
+
+.fig-details{
+    background-color: #fff;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 5px 20px;
+}
+
+.fig-name{
+    color:  black;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 2px;
+}
+
+.figurine-price{
+    color: black;
+    font-weight: 800;
+    font-size: 10px;
+    line-height: 3px;
+}
+
+footer{
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 100px;
+}
